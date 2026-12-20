@@ -1,7 +1,7 @@
 namespace nn_dropout;
 
 import std;
-import .internal.core;
+import .internal.nn_dropout_core;
 
 struct DropoutOut {
     ok:    bool    = false,
@@ -30,7 +30,7 @@ fn apply_mask(x: const f64[:], p: f64, training: bool, seed: i64) -> DropoutOut 
     var st = if seed <= 0 { 1 } else { seed & 2147483647 };
     var out = DropoutOut { ok: true, rc: 0, scale: scale, .. };
     for i in 0..n {
-        if core::lcg_u(st) >= p {
+        if nn_dropout_core::lcg_u(st) >= p {
             out.data[i] = x[i] * scale;
             out.kept += 1;
         } else {

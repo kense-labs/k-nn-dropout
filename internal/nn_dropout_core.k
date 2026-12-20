@@ -1,4 +1,4 @@
-namespace core;
+namespace nn_dropout_core;
 
 import std;
 
