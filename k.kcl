@@ -1,6 +1,6 @@
 package {
     name = "nn_dropout"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1710 K 随机失活 (科学计算与智能 / 神经网络)"
