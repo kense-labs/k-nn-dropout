@@ -1,6 +1,6 @@
 # k-nn-dropout
 
-K1710 · 随机失活 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1710 · 随机失活 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 反向缩放随机失活（Inverted Dropout）算子，训练模式按 1/(1-p) 缩放保留元素，推理模式恒等透传。
 
@@ -11,7 +11,7 @@ K1710 · 随机失活 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_dropout;`：
 
 ```sh
-k add kense-labs/k-nn-dropout --version "^0.1.0"
+k add kense-labs/k-nn-dropout --version "^0.1.1"
 k lock
 k audit
 ```
