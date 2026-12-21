@@ -11,12 +11,12 @@ struct DropoutOut {
     data:  f64[32] = [0.0; 32],
 }
 
-fn dropout_diagnostic(rc: i64) -> const u8[:] {
+inline fn dropout_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid tensor length (1..32) or dropout p not in [0, 1)";
 }
 
-fn apply_mask(x: const f64[:], p: f64, training: bool, seed: i64) -> DropoutOut {
+inline fn apply_mask(x: const f64[:], p: f64, training: bool, seed: i64) -> DropoutOut {
     let n = x.len;
     if n < 1 || n > 32 || p < 0.0 || p >= 1.0 {
         return DropoutOut { ok: false, rc: 1, .. };
